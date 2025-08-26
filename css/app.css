@@ -1,0 +1,14 @@
+@import "base.css";
+@import "component.css";
+@import "swiper-custom.css";
+
+.swiper {
+    --swiper-pagination-bottom: 40px;
+    --swiper-pagination-top: auto;
+}
+.swiper-slide img {
+    --sw-aspect-ratio: 11 / 16;
+}
+.swiper-wrapper {
+    padding: 6rem 0;
+}
